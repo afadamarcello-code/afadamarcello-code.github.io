@@ -229,11 +229,49 @@
       <p class="section-label">Portfolio</p>
       <h1>Data Science Projects</h1>
       <p>End-to-end machine learning pipelines, predictive modeling, and deployed applications.</p>
+      <p class="page-note">Live demos run on free Streamlit hosting, so a demo may take up to a minute to wake.</p>
     </div>
   </section>
 
   <section class="container">
     <div class="projects-grid">
+
+      <!-- New: AXIS Applied ML & Deep Learning capstone -->
+      <div class="project-card">
+        <div class="browser-mockup" onclick="window.open('https://github.com/afadamarcello-code/axis-tabular-dl-capstone', '_blank')" style="cursor: pointer;">
+          <div class="browser-chrome">
+            <span class="browser-dot red"></span>
+            <span class="browser-dot yellow"></span>
+            <span class="browser-dot green"></span>
+          </div>
+          <div class="browser-content">
+            <div class="project-logo">
+              Tabular Deep Learning
+              <span>Stroke Risk &amp; Used-Car Pricing</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 onclick="window.open('https://github.com/afadamarcello-code/axis-tabular-dl-capstone', '_blank')" style="cursor: pointer;">Deep Learning on Tabular Data: Stroke Risk &amp; Used-Car Pricing</h3>
+          <p onclick="window.open('https://github.com/afadamarcello-code/axis-tabular-dl-capstone', '_blank')" style="cursor: pointer;">A reproducible capstone repo that runs two datasets end to end: stroke-risk classification on 5,110 patient records (4.9% positive, handled with class weights instead of resampling), and used-car price regression on 360,848 listings after cleaning. Both run through leakage-free pipelines, and the regression work compares a Keras Functional API Tabular ResNet (RMSE $6,942) against a LightGBM baseline (RMSE $6,604) instead of only reporting the better number.</p>
+          <div class="card-meta">
+            <div class="card-tags">
+              <span>Python</span>
+              <span>Keras</span>
+              <span>Scikit-learn</span>
+              <span>LightGBM</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/afadamarcello-code/axis-tabular-dl-capstone" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://github.com/afadamarcello-code/axis-tabular-dl-capstone/tree/main/notebooks" target="_blank" aria-label="Phase Notebooks">
+                <i class="fa-solid fa-book-open"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <!-- Flagship Project: Credit Risk AI Engine -->
       <div class="project-card">
@@ -261,11 +299,48 @@
               <span>Streamlit</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/afadamarcello-code/credit-risk-expected-loss-engine" target="_blank" aria-label="GitHub">
+              <a href="https://github.com/afadamarcello-code/Credit-Risk-Analysis-Engine" target="_blank" aria-label="GitHub">
                 <i class="fa-brands fa-github"></i>
               </a>
               <a href="https://credit-risk-ai-eng.streamlit.app/" target="_blank" aria-label="Live Demo">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- New: Hard Hat Detection (AXIS Deep Learning, Level 1) -->
+      <div class="project-card">
+        <div class="browser-mockup" onclick="window.open('https://github.com/afadamarcello-code/hard-hat-detection', '_blank')" style="cursor: pointer;">
+          <div class="browser-chrome">
+            <span class="browser-dot red"></span>
+            <span class="browser-dot yellow"></span>
+            <span class="browser-dot green"></span>
+          </div>
+          <div class="browser-content">
+            <div class="project-logo">
+              Hard Hat
+              <span>YOLO11n Detector</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 onclick="window.open('https://github.com/afadamarcello-code/hard-hat-detection', '_blank')" style="cursor: pointer;">Hard Hat Detection with YOLO11n</h3>
+          <p onclick="window.open('https://github.com/afadamarcello-code/hard-hat-detection', '_blank')" style="cursor: pointer;">AXIS Deep Learning Level 1 course project: a YOLO11n model that detects heads and helmets on construction-site images and video, and flags workers without a helmet. Trained on 4,916 Roboflow images and evaluated once on 706 held-out test images: helmet mAP50 0.978, head mAP50 0.959. About 69 FPS on a T4 GPU and 17 FPS on a CPU, with a Gradio demo for image and video uploads.</p>
+          <div class="card-meta">
+            <div class="card-tags">
+              <span>Python</span>
+              <span>YOLO11n</span>
+              <span>Ultralytics</span>
+              <span>Gradio</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/afadamarcello-code/hard-hat-detection" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://www.kaggle.com/code/ahmedfada/notebook33bf9d5350" target="_blank" aria-label="Training Notebook">
+                <i class="fa-solid fa-book-open"></i>
               </a>
             </div>
           </div>
@@ -298,7 +373,7 @@
               <span>Pandas</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/afadamarcello-code" target="_blank" aria-label="GitHub">
+              <a href="https://github.com/afadamarcello-code/movie-recommender-system" target="_blank" aria-label="GitHub">
                 <i class="fa-brands fa-github"></i>
               </a>
               <a href="https://movie-recommender-system-afadamarcello.streamlit.app/" target="_blank" aria-label="Live Demo">
